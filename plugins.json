@@ -268,10 +268,10 @@
     },
     {
         "iconUrl":  "https://www.google.com/s2/favicons?domain=cizgivedizi.net\u0026sz=%size%",
-        "fileHash":  "sha256-6959952777a2b5203b94355936215af7e828f667362b692937719e58a45e8088",
+        "fileHash":  "sha256-be32c869eb7b99bba4a5f95ac36f499631040100b1a81738e3d7546e6289838f",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/lepotane/MRC-builds",
-        "fileSize":  34717,
+        "fileSize":  38141,
         "status":  1,
         "language":  "tr",
         "authors":  [
@@ -283,7 +283,7 @@
                         "Movie",
                         "Anime"
                     ],
-        "version":  5,
+        "version":  6,
         "internalName":  "CizgiVeDizi",
         "description":  "Çizgi ve Dizi - Çizgi filmler, diziler ve animeler için kesintisiz izleme.",
         "url":  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/CizgiVeDizi.cs3",
