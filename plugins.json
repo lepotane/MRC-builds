@@ -1158,11 +1158,11 @@
     },
     {
         "iconUrl":  "https://www.google.com/s2/favicons?sz=64\u0026domain=sinemacc.com",
-        "fileHash":  "sha256-e1fbd71165c7ace974ddc3afcdb8ab4200025733930b223629979f30504cf025",
+        "fileHash":  "sha256-87eef17ad1e68293cb8f837480d2c00bec314a2e1a16257458e7bf0a18e6b98b",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/lepotane/MRC-builds",
-        "fileSize":  18555,
-        "status":  0,
+        "fileSize":  18566,
+        "status":  1,
         "language":  "tr",
         "authors":  [
                         "MRC"
@@ -1170,7 +1170,7 @@
         "tvTypes":  [
                         "Movie"
                     ],
-        "version":  8,
+        "version":  9,
         "internalName":  "SinemaCX",
         "description":  "SinemaCX - Türkçe dublaj ve altyazılı HD yabancı filmler.",
         "url":  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/SinemaCX.cs3",
