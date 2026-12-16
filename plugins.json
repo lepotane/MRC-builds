@@ -224,11 +224,11 @@
     },
     {
         "iconUrl":  "https://www.google.com/s2/favicons?domain=cizgidizi.net\u0026sz=%size%",
-        "fileHash":  "sha256-44a5bac6bc05e1c56227f8cd9cbe7629c688c93e077830ded04da791bb693a97",
+        "fileHash":  "sha256-5e3cc8d4d2b383dffc8574ac9dccfcb337a56f68580abb5ccc6844177f2b36d6",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/lepotane/MRC-builds",
-        "fileSize":  67571,
-        "status":  0,
+        "fileSize":  75919,
+        "status":  1,
         "language":  "tr",
         "authors":  [
                         "MRC"
@@ -238,7 +238,7 @@
                         "Anime",
                         "TvSeries"
                     ],
-        "version":  4,
+        "version":  5,
         "internalName":  "CizgiDizi",
         "description":  "ÇizgiDizi - Çizgi filmler, animeler ve diziler için reklamsız izleme platformu.",
         "url":  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/CizgiDizi.cs3",
