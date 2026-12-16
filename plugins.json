@@ -246,11 +246,11 @@
     },
     {
         "iconUrl":  "https://www.google.com/s2/favicons?domain=cizgimax.online\u0026sz=%size%",
-        "fileHash":  "sha256-26c3b246d60cc4ff691db1e6e8c46d4c865a40b822e4d717a8ff10aba39de495",
+        "fileHash":  "sha256-a2e94d93612000caa0b0bff332bbe276abc27da6979b1fb36c037c99e509ff3f",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/lepotane/MRC-builds",
-        "fileSize":  77598,
-        "status":  0,
+        "fileSize":  88373,
+        "status":  1,
         "language":  "tr",
         "authors":  [
                         "MRC"
@@ -260,19 +260,19 @@
                         "Anime",
                         "Movie"
                     ],
-        "version":  10,
+        "version":  11,
         "internalName":  "CizgiMax",
-        "description":  "ÇizgiMax - Full HD ve reklamsız çizgi film arşivi. PASİF: oynatıcı/çizgi film kaynakları çalışmıyor.",
+        "description":  "ÇizgiMax - Full HD ve reklamsız çizgi film arşivi (media/byse + iframe kaynakları).",
         "url":  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/CizgiMax.cs3",
         "name":  "CizgiMax"
     },
     {
         "iconUrl":  "https://www.google.com/s2/favicons?domain=cizgivedizi.net\u0026sz=%size%",
-        "fileHash":  "sha256-e135b68ddb870a8196f64776be93cd08d07c22f1a9b50b4a0b2ff91243ef09f0",
+        "fileHash":  "sha256-6959952777a2b5203b94355936215af7e828f667362b692937719e58a45e8088",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/lepotane/MRC-builds",
-        "fileSize":  34237,
-        "status":  0,
+        "fileSize":  34717,
+        "status":  1,
         "language":  "tr",
         "authors":  [
                         "MRC"
@@ -283,7 +283,7 @@
                         "Movie",
                         "Anime"
                     ],
-        "version":  4,
+        "version":  5,
         "internalName":  "CizgiVeDizi",
         "description":  "Çizgi ve Dizi - Çizgi filmler, diziler ve animeler için kesintisiz izleme.",
         "url":  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/CizgiVeDizi.cs3",
@@ -416,11 +416,11 @@
     },
     {
         "iconUrl":  "https://www.google.com/s2/favicons?domain=https://dizi73.life\u0026sz=%size%",
-        "fileHash":  "sha256-38304f96afa45b3e35221d6d41b9229e0b59d9d03d6e3364fd16b770014dae2a",
+        "fileHash":  "sha256-785db4c81185fd7857970205ee7bccac1cfb5e0062927c0484c1c165861f8a5c",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/lepotane/MRC-builds",
-        "fileSize":  17418,
-        "status":  0,
+        "fileSize":  17419,
+        "status":  1,
         "language":  "tr",
         "authors":  [
                         "MRC"
@@ -429,7 +429,7 @@
                         "Movie",
                         "TvSeries"
                     ],
-        "version":  6,
+        "version":  7,
         "internalName":  "DiziLife",
         "description":  "DiziLife - Türkçe dizi ve film izleme platformu.",
         "url":  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziLife.cs3",
@@ -662,11 +662,11 @@
     },
     {
         "iconUrl":  "https://www.google.com/s2/favicons?domain=https://www.filmekseni.vip\u0026sz=%size%",
-        "fileHash":  "sha256-76321a9015bc57eaf705dd6ca96d7fe997ab91c69467bf211303b4254e07ef97",
+        "fileHash":  "sha256-7b77f7461a894e368fc95e04c3f9f9688678b11f447faaac96f77f0f84891fae",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/lepotane/MRC-builds",
-        "fileSize":  44075,
-        "status":  0,
+        "fileSize":  44073,
+        "status":  1,
         "language":  "tr",
         "authors":  [
                         "MRC"
@@ -675,9 +675,9 @@
                         "Movie",
                         "TvSeries"
                     ],
-        "version":  6,
+        "version":  7,
         "internalName":  "FilmEkseni",
-        "description":  "Film Ekseni - PASİF: yeni domain bulunamadı (19.11.2026). filmekseni.vip NXDOMAIN; .net/.cc/.org ölü .vip\u0027e 301, .net TR ISP engelli.",
+        "description":  "Film Ekseni - Türkçe dublaj ve altyazılı film/dizi arşivi (filmekseni.pro).",
         "url":  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FilmEkseni.cs3",
         "name":  "FilmEkseni"
     },
@@ -724,11 +724,11 @@
     },
     {
         "iconUrl":  "https://www.google.com/s2/favicons?sz=64\u0026domain=filmmodu.one",
-        "fileHash":  "sha256-2ccd17deb7af5fff82a19ed56722157e6714f65147c447bb1e096124373874b2",
+        "fileHash":  "sha256-5543ec9621a45c277463acfd0b808d7d9a2b686a5e50ff02e468982ec3851d7b",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/lepotane/MRC-builds",
-        "fileSize":  34193,
-        "status":  0,
+        "fileSize":  26928,
+        "status":  1,
         "language":  "tr",
         "authors":  [
                         "MRC"
@@ -736,7 +736,7 @@
         "tvTypes":  [
                         "Movie"
                     ],
-        "version":  7,
+        "version":  8,
         "internalName":  "FilmModu",
         "description":  "FilmModu - 1080p Full HD film izleme keyfi.",
         "url":  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FilmModu.cs3",
