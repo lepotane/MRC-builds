@@ -457,11 +457,11 @@
     },
     {
         "iconUrl":  "https://www.google.com/s2/favicons?domain=dizimag.net\u0026sz=%size%",
-        "fileHash":  "sha256-c5a347833fdd9872c5f5aa65dff12df3a4988029da9644e29426e5bddc81afd6",
+        "fileHash":  "sha256-b5ab494f34515ca182521d4b6215e542661734e2dfaa5e9df0bdff56f24b542c",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/lepotane/MRC-builds",
-        "fileSize":  57357,
-        "status":  0,
+        "fileSize":  31889,
+        "status":  1,
         "language":  "tr",
         "authors":  [
                         "MRC"
@@ -469,7 +469,7 @@
         "tvTypes":  [
                         "TvSeries"
                     ],
-        "version":  3,
+        "version":  4,
         "internalName":  "DiziMag",
         "description":  "DiziMag - En yeni yabancı dizi ve filmleri 1080p Full HD izleyin.",
         "url":  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziMag.cs3",
