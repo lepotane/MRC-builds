@@ -703,10 +703,10 @@
     },
     {
         "iconUrl":  "https://www.google.com/s2/favicons?sz=64\u0026domain=filmmakinesi.to",
-        "fileHash":  "sha256-f46ed5557b7bea1d6e8841f94b615d144f47892276323ef3f6ce6d34d12a2235",
+        "fileHash":  "sha256-26e53c6b07b10faef0a10a77df0cbb3ba30f17b25e44c20bb2e833b49996664d",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/lepotane/MRC-builds",
-        "fileSize":  57500,
+        "fileSize":  61232,
         "status":  1,
         "language":  "tr",
         "authors":  [
@@ -716,7 +716,7 @@
                         "Movie",
                         "TvSeries"
                     ],
-        "version":  8,
+        "version":  9,
         "internalName":  "FilmMakinesi",
         "description":  "FilmMakinesi - En yeni 1080p Full HD film izleme sitesi.",
         "url":  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/FilmMakinesi.cs3",
@@ -764,10 +764,10 @@
     },
     {
         "iconUrl":  "https://www.google.com/s2/favicons?sz=64\u0026domain=hdfilmcehennemi.nl",
-        "fileHash":  "sha256-2085640724a594024e6edc0bd325a464c47c8123db48d7c59a642cd89ccdd3d5",
+        "fileHash":  "sha256-698518a732f88a78f9b375d66ca21a6a103d852b1dbd89cfc388a3bbc7f4fbd6",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/lepotane/MRC-builds",
-        "fileSize":  64030,
+        "fileSize":  43290,
         "status":  1,
         "language":  "tr",
         "authors":  [
@@ -777,7 +777,7 @@
                         "Movie",
                         "TvSeries"
                     ],
-        "version":  11,
+        "version":  12,
         "internalName":  "HDFilmCehennemi",
         "description":  "HDFilmCehennemi - HD film ve dizi izleme (19 dogrulanmis kategori HTML\u0027inden beslenir).",
         "url":  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/HDFilmCehennemi.cs3",
