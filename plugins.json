@@ -1507,10 +1507,10 @@
     },
     {
         "iconUrl":  "https://www.google.com/s2/favicons?sz=64\u0026domain=imdb.su",
-        "fileHash":  "sha256-9395a007ee5781156a4d65660af06504adc84ea714b0ea9ee2e751974dfa5c77",
+        "fileHash":  "sha256-90bc46b908a76102cf4c8ae67cd5e124ff0545e25840e0a91d7c2c8d5d83193b",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/lepotane/MRC-builds",
-        "fileSize":  43803,
+        "fileSize":  66584,
         "status":  1,
         "language":  "en",
         "authors":  [
@@ -1520,7 +1520,7 @@
                         "Movie",
                         "TvSeries"
                     ],
-        "version":  1,
+        "version":  2,
         "internalName":  "IMDbSu",
         "description":  "IMDb bilgileri + imdb.su tam film/dizi oynatma (IMDb ID ile).",
         "url":  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/IMDbSu.cs3",
