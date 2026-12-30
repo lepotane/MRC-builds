@@ -1504,5 +1504,26 @@
         "description":  "YoTurkish - Türk dizileri ve bölümleri arşivi.",
         "url":  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/YoTurkish.cs3",
         "name":  "YoTurkish"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?sz=64\u0026domain=imdb.su",
+        "fileHash":  "sha256-9395a007ee5781156a4d65660af06504adc84ea714b0ea9ee2e751974dfa5c77",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/lepotane/MRC-builds",
+        "fileSize":  43803,
+        "status":  1,
+        "language":  "en",
+        "authors":  [
+                        "MRC"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "version":  1,
+        "internalName":  "IMDbSu",
+        "description":  "IMDb bilgileri + imdb.su tam film/dizi oynatma (IMDb ID ile).",
+        "url":  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/IMDbSu.cs3",
+        "name":  "IMDbSu"
     }
 ]
