@@ -375,11 +375,11 @@
     },
     {
         "iconUrl":  "https://www.google.com/s2/favicons?domain=dizigom1.co\u0026sz=%size%",
-        "fileHash":  "sha256-ed481911ad9c193a8628008b95dd3b62ebd15f77165e463836701ef752800a0e",
+        "fileHash":  "sha256-a420c2cd80d7544cc5d9d8450ba493d58dcb3ae49e283c8b1d4e1d73a642044d",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/lepotane/MRC-builds",
         "fileSize":  48936,
-        "status":  0,
+        "status":  1,
         "language":  "tr",
         "authors":  [
                         "MRC"
@@ -388,7 +388,7 @@
                         "TvSeries",
                         "Movie"
                     ],
-        "version":  20,
+        "version":  21,
         "internalName":  "DiziGom",
         "description":  "DiziGom - Türkçe altyazılı yabancı, Kore ve popüler diziler.",
         "url":  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziGom.cs3",
@@ -457,11 +457,11 @@
     },
     {
         "iconUrl":  "https://www.google.com/s2/favicons?domain=dizimag.net\u0026sz=%size%",
-        "fileHash":  "sha256-3e50f02cb4e072985dd670d6372a6a340712d1c26ee1e403b66724531ea5b01a",
+        "fileHash":  "sha256-e69d7f1dc8daf0fb8d2a2cc81187aa268ccfffdf1420e54a0915a8038055a6e0",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/lepotane/MRC-builds",
         "fileSize":  33322,
-        "status":  0,
+        "status":  1,
         "language":  "tr",
         "authors":  [
                         "MRC"
@@ -469,7 +469,7 @@
         "tvTypes":  [
                         "TvSeries"
                     ],
-        "version":  5,
+        "version":  6,
         "internalName":  "DiziMag",
         "description":  "DiziMag - En yeni yabancı dizi ve filmleri 1080p Full HD izleyin.",
         "url":  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziMag.cs3",
@@ -477,11 +477,11 @@
     },
     {
         "iconUrl":  "https://www.google.com/s2/favicons?domain=https://www.dizimom.wiki\u0026sz=%size%",
-        "fileHash":  "sha256-72f1837c4e42830d64130fae58e83a51b15ae19abec4b7e6d28c008a5b6ae83c",
+        "fileHash":  "sha256-f7d857e3903f85552e29ff2663ccc16035a6fc0bd7d0b088e8ed14733f9aac58",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/lepotane/MRC-builds",
         "fileSize":  33646,
-        "status":  0,
+        "status":  1,
         "language":  "tr",
         "authors":  [
                         "MRC"
@@ -490,7 +490,7 @@
                         "Movie",
                         "TvSeries"
                     ],
-        "version":  15,
+        "version":  16,
         "internalName":  "DiziMom",
         "description":  "DiziMom - Binlerce yerli ve yabancı dizi arşivi, tüm sezonlar kesintisiz.",
         "url":  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/DiziMom.cs3",
