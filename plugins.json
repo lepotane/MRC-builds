@@ -61,10 +61,10 @@
     },
     {
         "iconUrl":  "https://t1.gstatic.com/faviconV2?client=SOCIAL\u0026type=FAVICON\u0026fallback_opts=TYPE,SIZE,URL\u0026url=https://animeyt.cc\u0026size=128",
-        "fileHash":  "sha256-a93ce1411a36fe821dd73c1b534ce6d9ac078dd2a845eb0a7e42571ad868d648",
+        "fileHash":  "sha256-5e644576702d2c35de70e5b6467efebf8e3afd05d20a215ed9be370325aa222b",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/lepotane/MRC-builds",
-        "fileSize":  57191,
+        "fileSize":  57209,
         "status":  1,
         "language":  "mx",
         "authors":  [
@@ -73,7 +73,7 @@
         "tvTypes":  [
                         "Anime"
                     ],
-        "version":  5,
+        "version":  6,
         "internalName":  "AnimeYTX",
         "description":  "AnimeYTX - Çevrimiçi anime dizileri ve filmleri izleme platformu.",
         "url":  "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/AnimeYTX.cs3",
